@@ -28,7 +28,18 @@
 - **Horas:** ~1.5 h
 
 ### Sesión 03 — 2026-12-21 (cerrada)
-- **Objetivo:** Estructura de carpetas fase-1..fase-6 y plan personal (calendario + métricas).
-- **Hecho:** creadas carpetas fase-1 a fase-6 con .gitkeep; calendario mixto y métricas definidos en log.md.
-- **Pendiente:** Día 7 — primer index.html con vista previa en vivo y commit.
-- **Horas:** ~0.5 h
+- **Objetivo:** Estructura de carpetas fase-1..fase-6 + calendario mixto + métricas.
+- **Hecho:** creadas 6 carpetas con .gitkeep; calendario mañana/tarde y métricas 6–8 h/semana definidos en README.md y log.md.
+- **Commit:** e17185d — "Fase 0: estructura de carpetas, calendario y metricas"
+- **Push:** verificado en origin/main.
+- **Pendiente:** Día 7 — primer index.html con vista previa en vivo.
+- **Próximo paso:** Sesión 04 — Primer HTML + vista previa en Acode + commit final de Fase 0.
+- **Horas:** ~0.5 h (total del día: ~2.5 h)
+## log.md — Fase 0 Móvil
+
+### Sesión 04 — 2026-12-21 (cerrada)
+- **Objetivo:** Día 7 — primer index.html con vista previa en vivo y commit final de Fase 0.
+- **Hecho:** creado `fase-1/index.html` con HTML mínimo; plugin Live Server activo (localhost:1024); vista previa verificada; corrección de `lang="es"`.
+- **Pendiente:** nada de Fase 0 móvil.
+- **Commit:** pendiente de confirmar push.
+- **Horas:** ~0.5 h (total del día: ~3 h)
