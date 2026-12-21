@@ -14,32 +14,36 @@
   - Repaso: lunes 30 min; revisión mensual 1 h
 - **Días flexibles:** 24, 25 y 31 dic + 1 ene. Regla: no 3 días seguidos sin avanzar.
 
-## Fase 0 Móvil
+## Fase 0 Móvil — CERRADA (2026-12-21)
 
-### Sesión 01 — 2026-12-21 (cerrada)
-- **Objetivo:** Terminal Alpine de Acode operativo con node, npm, git, python3 verificados.
-- **Hecho:** Alpine configurado. node 22.23.5, npm 10.9.1, git 2.47.3, python3 3.12.16, pip 24.3.1 verificados.
+### Sesión 01 — 2026-12-21
+- **Objetivo:** Terminal Alpine operativo con node, npm, git, python3.
+- **Hecho:** node 22.23.5, npm 10.9.1, git 2.47.3, python3 3.12.16, pip 24.3.1 verificados.
 - **Horas:** ~0.5 h
 
-### Sesión 02 — 2026-12-21 (cerrada)
-- **Objetivo:** Git configurado, repo learning-plan en GitHub y primer commit/push desde el móvil.
-- **Hecho:** user.name/email configurados; migrado de /sdcard a /public/learning-plan por bloqueo FUSE; commit efd75cb con README.md y log.md; push a origin/main con PAT y correo noreply.
+### Sesión 02 — 2026-12-21
+- **Objetivo:** Git configurado, repo en GitHub y primer commit/push.
+- **Hecho:** migrado a /public/learning-plan por bloqueo FUSE; commit efd75cb (README.md, log.md); PAT + noreply configurados.
 - **Commit:** efd75cb
 - **Horas:** ~1.5 h
 
-### Sesión 03 — 2026-12-21 (cerrada)
-- **Objetivo:** Estructura de carpetas fase-1..fase-6 + calendario mixto + métricas.
-- **Hecho:** creadas 6 carpetas con .gitkeep; calendario mañana/tarde y métricas 6–8 h/semana definidos en README.md y log.md.
-- **Commit:** e17185d — "Fase 0: estructura de carpetas, calendario y metricas"
-- **Push:** verificado en origin/main.
-- **Pendiente:** Día 7 — primer index.html con vista previa en vivo.
-- **Próximo paso:** Sesión 04 — Primer HTML + vista previa en Acode + commit final de Fase 0.
-- **Horas:** ~0.5 h (total del día: ~2.5 h)
-## log.md — Fase 0 Móvil
+### Sesión 03 — 2026-12-21
+- **Objetivo:** Estructura fase-1..fase-6 + calendario + métricas.
+- **Hecho:** 6 carpetas con .gitkeep; calendario mixto y métricas en README.md y log.md.
+- **Commit:** e17185d
+- **Horas:** ~0.5 h
 
-### Sesión 04 — 2026-12-21 (cerrada)
-- **Objetivo:** Día 7 — primer index.html con vista previa en vivo y commit final de Fase 0.
-- **Hecho:** creado `fase-1/index.html` con HTML mínimo; plugin Live Server activo (localhost:1024); vista previa verificada; corrección de `lang="es"`.
-- **Pendiente:** nada de Fase 0 móvil.
-- **Commit:** pendiente de confirmar push.
-- **Horas:** ~0.5 h (total del día: ~3 h)
+### Sesión 04 — 2026-12-21 (Día 7)
+- **Objetivo:** Primer index.html con vista previa en vivo.
+- **Hecho:** fase-1/index.html creado; Live Server funcionando en localhost:1024; vista previa verificada; commit y push.
+- **Commit:** 17443b8
+- **Horas:** ~0.5 h
+
+### Checklist de salida Fase 0 móvil: 7/7 COMPLETO
+- [x] Terminal Alpine operativo
+- [x] Repo learning-plan con commits desde móvil
+- [x] Autenticación GitHub (PAT + noreply)
+- [x] Almacenamiento resuelto (/public/learning-plan)
+- [x] Calendario semanal concreto
+- [x] Métricas definidas
+- [x] index.html con vista previa en vivo
