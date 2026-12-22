@@ -14,8 +14,6 @@
   - Repaso: lunes 30 min; revisión mensual 1 h
 - **Días flexibles:** 24, 25 y 31 dic + 1 ene. Regla: no 3 días seguidos sin avanzar.
 
-## Fase 0 Móvil — CERRADA (2026-12-21)
-
 ### Sesión 01 — 2026-12-21
 - **Objetivo:** Terminal Alpine operativo con node, npm, git, python3.
 - **Hecho:** node 22.23.5, npm 10.9.1, git 2.47.3, python3 3.12.16, pip 24.3.1 verificados.
@@ -47,3 +45,11 @@
 - [x] Calendario semanal concreto
 - [x] Métricas definidas
 - [x] index.html con vista previa en vivo
+## Fase 0 Móvil — CERRADA (2026-12-21)
+
+### Sesión 05 — 2026-12-22
+- **Objetivo:** Estructura HTML semántica de página personal (header, nav, main, section, footer).
+- **Hecho:** `fase-1/index.html` actualizado con HTML semántico; verificado en Live Server; corrección de `lang="es"`.
+- **Pendiente:** CSS básico (box model, flexbox) y estilos.
+- **Próximo paso:** Sesión 06 — Primeros estilos CSS (selectores, colores, tipografía, espaciado) y responsive básico.
+- **Horas:** ~1 h
